@@ -1,0 +1,15 @@
+﻿# Build & IDE folders
+out/
+build/
+.vs/
+*.user
+
+# Generated C++ recompilation output (users generate this from their own default.xex)
+generated/
+
+# Copyrighted Xbox 360 game assets & XEX (never commit to GitHub)
+game/
+*.xex
+*.xpr
+*.pak
+logs/
